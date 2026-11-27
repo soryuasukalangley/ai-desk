@@ -1,0 +1,51 @@
+# Tests on every push, plus a tripwire: any change to order code, workflows or agent config opens an alert.
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r exec/requirements.txt
+      - run: python -m pytest -q exec/tests desk/tools/tests
+
+  tripwire:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Alert on protected-file changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          DESK_OWNER: ${{ vars.DESK_OWNER || github.repository_owner }}
+        run: |
+          if [[ "$BEFORE" =~ ^0+$ ]]; then exit 0; fi
+          changed=$(git diff --name-only "$BEFORE" "$AFTER" -- exec .github .claude/settings.json .claude/hooks .claude/agents CLAUDE.md)
+          if [ -z "$changed" ]; then exit 0; fi
+          {
+            echo "Protected files changed in ${BEFORE:0:7}..${AFTER:0:7}. If you didn't make this change yourself, comment \`/kill\` on today's brief and revert it."
+            echo
+            echo '```'
+            echo "$changed"
+            echo '```'
+            echo
+            git log --format='- %h %an: %s' "$BEFORE..$AFTER"
+          } > body.md
+          bash exec/gh_notify.sh "Protected files changed" desk-alert body.md

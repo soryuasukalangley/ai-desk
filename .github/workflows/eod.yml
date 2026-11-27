@@ -1,0 +1,32 @@
+# 4:37 PM ET: rebuild trades.csv from the broker's own fills and refresh the account snapshot.
+name: eod
+on:
+  schedule:
+    - cron: "37 16 * * 1-5"
+      timezone: "America/New_York"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  log:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r exec/requirements.txt
+      - name: Log the day
+        env:
+          ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
+          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+        run: |
+          python exec/log_day.py
+          python exec/snapshot_account.py
+      - name: Commit
+        run: |
+          bash exec/commit_push.sh "desk: end of day log" desk/journal/trades.csv desk/state/account.json

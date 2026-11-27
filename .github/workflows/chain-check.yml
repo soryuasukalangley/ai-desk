@@ -1,0 +1,39 @@
+# 8:37 AM ET backstop: if the morning chain didn't produce a brief and tickets, say CHAIN BROKEN.
+name: chain-check
+on:
+  schedule:
+    - cron: "37 8 * * 1-5"
+      timezone: "America/New_York"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r exec/requirements.txt
+      - name: Check today's files
+        id: run
+        env:
+          ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
+          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+        run: |
+          set +e
+          python exec/chain_check.py > report.md 2>&1
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+          cat report.md
+      - name: CHAIN BROKEN
+        if: steps.run.outputs.code != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DESK_OWNER: ${{ vars.DESK_OWNER || github.repository_owner }}
+        run: bash exec/gh_notify.sh "CHAIN BROKEN $(TZ=America/New_York date +%F)" desk-alert report.md

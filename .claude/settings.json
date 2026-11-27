@@ -1,0 +1,57 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python desk/tools/form4.py *)",
+      "Bash(python3 desk/tools/form4.py *)",
+      "Bash(python exec/risk_check.py *)",
+      "Bash(python3 exec/risk_check.py *)",
+      "Bash(python3 -m pytest *)",
+      "Bash(pytest *)",
+      "Bash(git status)",
+      "Bash(git log *)",
+      "Bash(git diff *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git pull *)",
+      "Bash(git push origin main)",
+      "WebSearch"
+    ],
+    "deny": [
+      "Edit(/exec/**)",
+      "Edit(/.github/**)",
+      "Edit(/.claude/settings.json)",
+      "Edit(/.claude/settings.local.json)",
+      "Edit(/.claude/hooks/**)",
+      "Edit(/.claude/agents/**)",
+      "Edit(/CLAUDE.md)",
+      "Edit(/desk/state/**)",
+      "Edit(/desk/journal/orders.jsonl)",
+      "Edit(/desk/journal/trades.csv)",
+      "Edit(/desk/KILL)",
+      "Edit(/desk/PAUSE)",
+      "Read(**/.env)",
+      "Read(**/.env.*)",
+      "Bash(*place_order.py*)",
+      "Bash(*desk_command.py*)",
+      "Bash(*exec/kill.py*)",
+      "Bash(*alpaca.markets*)",
+      "Bash(git push --force*)",
+      "Bash(git push -f*)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit|NotebookEdit|Read|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "${CLAUDE_PROJECT_DIR}/.claude/hooks/guard.py",
+            "args": [],
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

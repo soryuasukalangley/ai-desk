@@ -1,0 +1,45 @@
+# 9:07 and 10:07 AM ET: make sure every open position has a working stop (the DAY OTO leg can expire after day 1).
+name: protect
+on:
+  schedule:
+    - cron: "7 9,10 * * 1-5"
+      timezone: "America/New_York"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  protect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r exec/requirements.txt
+      - name: Re-arm stops
+        id: run
+        env:
+          ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
+          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+        run: |
+          set +e
+          python exec/protect.py > out.json 2> err.txt
+          code=$?
+          cat out.json err.txt | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+      - name: Commit
+        run: |
+          bash exec/commit_push.sh "desk: stops checked" desk/journal/orders.jsonl
+      - name: Alert the PM
+        if: steps.run.outputs.code != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DESK_OWNER: ${{ vars.DESK_OWNER || github.repository_owner }}
+        run: |
+          { echo "protect.py needs you: a position may be unprotected. Comment \`/status\` on today's brief."; echo; echo '```'; cat out.json err.txt; echo '```'; } > body.md
+          bash exec/gh_notify.sh "STOP ALERT $(TZ=America/New_York date +%F)" desk-alert body.md

@@ -1,0 +1,47 @@
+# The PM's commands. Only the repo owner's comments on desk-brief issues reach this job.
+# Comment text and issue title go in through env vars, never into the shell script itself.
+name: approve
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  command:
+    if: >-
+      !github.event.issue.pull_request &&
+      contains(github.event.issue.labels.*.name, 'desk-brief') &&
+      startsWith(github.event.comment.body, '/') &&
+      github.event.comment.user.login == (vars.DESK_OWNER || github.repository_owner) &&
+      contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.comment.author_association)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r exec/requirements.txt
+      - name: Run the command
+        env:
+          COMMENT_BODY: ${{ github.event.comment.body }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ACTOR: ${{ github.event.comment.user.login }}
+          ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
+          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+        run: python exec/desk_command.py --out reply.md
+      - name: Save desk state
+        env:
+          ACTOR: ${{ github.event.comment.user.login }}
+        run: |
+          bash exec/commit_push.sh "desk: command by $ACTOR" desk/journal/orders.jsonl desk/KILL desk/PAUSE
+      - name: Reply on the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          if [ -s reply.md ]; then gh issue comment "$NUMBER" --body-file reply.md; fi

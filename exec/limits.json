@@ -1,0 +1,11 @@
+{
+  "risk_per_trade_pct": 1.0,
+  "max_open_positions": 5,
+  "max_position_pct": 10,
+  "max_daily_loss_pct": 3,
+  "max_tickets_per_day": 5,
+  "max_limit_above_ref_pct": 1.0,
+  "hold_days": 5,
+  "approval_cutoff_et": "15:30",
+  "paper_only": true
+}

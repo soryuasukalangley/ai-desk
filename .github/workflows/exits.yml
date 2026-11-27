@@ -1,0 +1,51 @@
+# 3:17 and 3:42 PM ET: close positions on trading day 5. Two runs, so one late or failed run gets a second chance.
+name: exits
+on:
+  schedule:
+    - cron: "17 15 * * 1-5"
+      timezone: "America/New_York"
+    - cron: "42 15 * * 1-5"
+      timezone: "America/New_York"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  exits:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r exec/requirements.txt
+      - name: Close day-5 positions
+        id: run
+        env:
+          ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
+          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+        run: |
+          set +e
+          python exec/exit_due.py > out.json 2> err.txt
+          code=$?
+          cat out.json err.txt | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          if grep -q '"EXIT"' out.json; then echo "exited=1" >> "$GITHUB_OUTPUT"; fi
+      - name: Commit
+        run: |
+          bash exec/commit_push.sh "desk: day-5 exits" desk/journal/orders.jsonl
+      - name: Tell the PM
+        if: steps.run.outputs.code != '0' || steps.run.outputs.exited == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DESK_OWNER: ${{ vars.DESK_OWNER || github.repository_owner }}
+          CODE: ${{ steps.run.outputs.code }}
+        run: |
+          d=$(TZ=America/New_York date +%F)
+          { echo '```'; cat out.json err.txt; echo '```'; } > body.md
+          if [ "$CODE" != "0" ]; then title="EXIT ALERT $d"; else title="Exits $d"; fi
+          bash exec/gh_notify.sh "$title" desk-alert body.md
