@@ -1,31 +1,8 @@
 # AI trading desk on Claude
 
-A Claude build of the six-agent desk from @51bodila's "How to Build 24/7 AI Trading System With GrokBot". Scout, Analyst, Quant, Skeptic, Risk and Journal do the work, and you (the PM) approve every trade. It runs on paper money until you decide otherwise.
+A Claude build of the six-agent desk. Scout, Analyst, Quant, Skeptic, Risk and Journal do the work, and you (the PM) approve every trade. It runs on paper money until you decide otherwise.
 
 **This is not financial advice.** It's software for testing a strategy on a paper account. "No edge" is a good outcome: it means you didn't lose real money finding out.
-
-## How it maps from GrokBot
-
-| In the article (GrokBot) | Here (Claude) |
-|---|---|
-| 6 bots, each with a Description | 6 Claude Code subagents in `.claude/agents/`; the file body is the description |
-| Group chat and "file ready" messages | The `morning-desk` skill runs scout → analyst → skeptic → risk in one session. Files are still the handoff |
-| The bot computer's `/workspace/desk` | This GitHub repo. Each run clones it and pushes back to `main` |
-| Routines | Claude Code **scheduled tasks** (run in the cloud with your laptop closed) for the thinking. **GitHub Actions** cron for anything that touches the broker |
-| The "morning scan" skill | `.claude/skills/morning-desk/` plus `desk/tools/form4.py`, a real Form 4 parser |
-| Auto-review "Ask first" / "Allow automatically" | `.claude/settings.json` permission rules plus `.claude/hooks/guard.py` |
-| Approval cards on your phone | A GitHub issue per brief. You reply `/approve 1 3` from the GitHub mobile app |
-| Keys in `.env`, entered with "Take over" | Alpaca keys as GitHub Actions secrets. Claude never sees them |
-| Opus 5.5 behind GrokBot's router | Native. Analyst, Quant and Skeptic use `model: opus`; Scout, Risk and Journal use `sonnet`. Change one line per agent |
-| X as Scout's home turf | Not available: Claude can't read x.com directly. The signal is SEC filings anyway, so news comes from web search |
-
-## What's different from the article, and why
-
-1. **Claude never touches the broker.** In the article, the Risk bot places orders from the same computer where Scout reads the web all night, with the keys in `.env`. A prompt injection in one scraped page is then one step from your brokerage. Here the agents only write tickets. Your `/approve` comment triggers GitHub Actions, which holds the keys and re-checks every limit against the live account before submitting. The agent's share count is ignored; code recomputes it.
-2. **The day-2 stop gap is closed.** The article attaches the stop to a DAY limit entry as an OTO order. Alpaca's OTO legs take the entry's time-in-force, so that stop can expire at the close of day 1 and leave days 2-5 unprotected. `protect.yml` re-arms a GTC stop for any unprotected position every morning.
-3. **Jobs that must run on time don't use a model.** Exits, stop checks, snapshots and the trade log are plain Python on Actions cron. Where a miss costs money, the job is scheduled twice. `trades.csv` is built from the broker's fills, so Journal grades results it can't edit.
-4. **`/kill` keeps your stops.** The article's kill cancels every order, which unprotects your open positions at exactly the wrong moment. Here `/kill` cancels entries only, and `/flatten` closes everything.
-5. **Code does Scout's filtering.** `form4.py` reads every Form 4 in the SEC daily index and flags batches, offering purchases and 10b5-1 plans. Scout then judges the shortlist.
 
 ## A day at the desk (times ET)
 
