@@ -1,0 +1,6 @@
+{"date": "2026-12-01", "tickets": [
+  {"n": 1, "symbol": "RELY", "side": "buy", "last_close": 22.40, "limit_price": 22.51, "atr14": 1.19,
+   "stop_price": 20.14, "shares": 421, "risk_usd": 997.77,
+   "thesis": "CEO bought $1.09M open market (50,000 sh at $21.78); base FV $25.14 (+12%), low $20.03",
+   "links": {"filing": "https://www.sec.gov/Archives/edgar/data/1782170/000139225926000009/0001392259-26-000009.txt", "scout": "desk/inbox/2026-12-01-scout.md", "analyst": "desk/inbox/2026-12-01-analyst.md", "skeptic": "desk/inbox/2026-12-01-skeptic.md"}}
+]}

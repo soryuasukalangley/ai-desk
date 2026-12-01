@@ -1,0 +1,633 @@
+{
+  "index_date": "2026-11-30",
+  "index_url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261130.idx",
+  "form4_filings": 1117,
+  "purchases_any_insider": 210,
+  "candidates": [
+    {
+      "ticker": "BH",
+      "issuer": "Biglari Holdings Inc.",
+      "issuer_cik": "0001726173",
+      "insider": "BIGLARI, SARDAR",
+      "reporting_owners": [
+        "BIGLARI, SARDAR",
+        "BIGLARI CAPITAL CORP.",
+        "LION FUND, L.P."
+      ],
+      "title": "Chairman and CEO",
+      "csuite": true,
+      "shares": 11570.0,
+      "avg_price": 370.7238,
+      "value_usd": 4289274.4,
+      "transaction_dates": [
+        "2026-11-25",
+        "2026-11-30"
+      ],
+      "accepted": "2026-11-30T19:16:09-05:00",
+      "date_filed": "20261130",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1334429/000092189526003269/0000921895-26-003269-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "BH",
+      "issuer": "Biglari Holdings Inc.",
+      "issuer_cik": "0001726173",
+      "insider": "BIGLARI, SARDAR",
+      "reporting_owners": [
+        "BIGLARI, SARDAR",
+        "BIGLARI CAPITAL CORP.",
+        "LION FUND, L.P."
+      ],
+      "title": "Chairman and CEO",
+      "csuite": true,
+      "shares": 11570.0,
+      "avg_price": 370.7238,
+      "value_usd": 4289274.4,
+      "transaction_dates": [
+        "2026-11-25",
+        "2026-11-30"
+      ],
+      "accepted": "2026-11-30T19:16:09-05:00",
+      "date_filed": "20261130",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1334430/000092189526003269/0000921895-26-003269-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "BH",
+      "issuer": "Biglari Holdings Inc.",
+      "issuer_cik": "0001726173",
+      "insider": "BIGLARI, SARDAR",
+      "reporting_owners": [
+        "BIGLARI, SARDAR",
+        "BIGLARI CAPITAL CORP.",
+        "LION FUND, L.P."
+      ],
+      "title": "Chairman and CEO",
+      "csuite": true,
+      "shares": 11570.0,
+      "avg_price": 370.7238,
+      "value_usd": 4289274.4,
+      "transaction_dates": [
+        "2026-11-25",
+        "2026-11-30"
+      ],
+      "accepted": "2026-11-30T19:16:09-05:00",
+      "date_filed": "20261130",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1726173/000092189526003269/0000921895-26-003269-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "BH",
+      "issuer": "Biglari Holdings Inc.",
+      "issuer_cik": "0001726173",
+      "insider": "BIGLARI, SARDAR",
+      "reporting_owners": [
+        "BIGLARI, SARDAR",
+        "BIGLARI CAPITAL CORP.",
+        "LION FUND, L.P."
+      ],
+      "title": "Chairman and CEO",
+      "csuite": true,
+      "shares": 11570.0,
+      "avg_price": 370.7238,
+      "value_usd": 4289274.4,
+      "transaction_dates": [
+        "2026-11-25",
+        "2026-11-30"
+      ],
+      "accepted": "2026-11-30T19:16:09-05:00",
+      "date_filed": "20261130",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1334426/000092189526003269/0000921895-26-003269-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "FIVN",
+      "issuer": "Five9, Inc.",
+      "issuer_cik": "0001288847",
+      "insider": "Mathradas Amit",
+      "reporting_owners": [
+        "Mathradas Amit"
+      ],
+      "title": "Chief Executive Officer",
+      "csuite": true,
+      "shares": 61957.0,
+      "avg_price": 24.13,
+      "value_usd": 1495022.41,
+      "transaction_dates": [
+        "2026-11-27"
+      ],
+      "accepted": "2026-11-30T16:02:33-05:00",
+      "date_filed": "20261130",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1288847/000177068626000012/0001770686-26-000012-index.htm",
+      "flags": [],
+      "notes": []
+    },
+    {
+      "ticker": "FIVN",
+      "issuer": "Five9, Inc.",
+      "issuer_cik": "0001288847",
+      "insider": "Mathradas Amit",
+      "reporting_owners": [
+        "Mathradas Amit"
+      ],
+      "title": "Chief Executive Officer",
+      "csuite": true,
+      "shares": 61957.0,
+      "avg_price": 24.13,
+      "value_usd": 1495022.41,
+      "transaction_dates": [
+        "2026-11-27"
+      ],
+      "accepted": "2026-11-30T16:02:33-05:00",
+      "date_filed": "20261130",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1770686/000177068626000012/0001770686-26-000012-index.htm",
+      "flags": [],
+      "notes": []
+    },
+    {
+      "ticker": "RELY",
+      "issuer": "Remitly Global, Inc.",
+      "issuer_cik": "0001782170",
+      "insider": "Gunningham Sebastian J",
+      "reporting_owners": [
+        "Gunningham Sebastian J"
+      ],
+      "title": "Chief Executive Officer",
+      "csuite": true,
+      "shares": 50000.0,
+      "avg_price": 21.78,
+      "value_usd": 1089000.0,
+      "transaction_dates": [
+        "2026-11-30"
+      ],
+      "accepted": "2026-11-30T16:17:26-05:00",
+      "date_filed": "20261130",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1392259/000139225926000009/0001392259-26-000009-index.htm",
+      "flags": [],
+      "notes": []
+    },
+    {
+      "ticker": "RELY",
+      "issuer": "Remitly Global, Inc.",
+      "issuer_cik": "0001782170",
+      "insider": "Gunningham Sebastian J",
+      "reporting_owners": [
+        "Gunningham Sebastian J"
+      ],
+      "title": "Chief Executive Officer",
+      "csuite": true,
+      "shares": 50000.0,
+      "avg_price": 21.78,
+      "value_usd": 1089000.0,
+      "transaction_dates": [
+        "2026-11-30"
+      ],
+      "accepted": "2026-11-30T16:17:26-05:00",
+      "date_filed": "20261130",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1782170/000139225926000009/0001392259-26-000009-index.htm",
+      "flags": [],
+      "notes": []
+    },
+    {
+      "ticker": "TPST",
+      "issuer": "Tempest Therapeutics, Inc.",
+      "issuer_cik": "0001544227",
+      "insider": "Angel Matthew",
+      "reporting_owners": [
+        "Angel Matthew"
+      ],
+      "title": "President and CEO",
+      "csuite": true,
+      "shares": 3683241.0,
+      "avg_price": 0.2715,
+      "value_usd": 999999.93,
+      "transaction_dates": [
+        "2026-11-29"
+      ],
+      "accepted": "2026-11-30T16:59:09-05:00",
+      "date_filed": "20261130",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1931356/000121390026124971/0001213900-26-124971-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "TPST",
+      "issuer": "Tempest Therapeutics, Inc.",
+      "issuer_cik": "0001544227",
+      "insider": "Angel Matthew",
+      "reporting_owners": [
+        "Angel Matthew"
+      ],
+      "title": "President and CEO",
+      "csuite": true,
+      "shares": 3683241.0,
+      "avg_price": 0.2715,
+      "value_usd": 999999.93,
+      "transaction_dates": [
+        "2026-11-29"
+      ],
+      "accepted": "2026-11-30T16:59:09-05:00",
+      "date_filed": "20261130",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1544227/000121390026124971/0001213900-26-124971-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "APLD",
+      "issuer": "Applied Digital Corp.",
+      "issuer_cik": "0001144879",
+      "insider": "Zhang Jason Gechen",
+      "reporting_owners": [
+        "Zhang Jason Gechen"
+      ],
+      "title": "President",
+      "csuite": true,
+      "shares": 75000.0,
+      "avg_price": 12.91,
+      "value_usd": 968250.0,
+      "transaction_dates": [
+        "2026-11-27"
+      ],
+      "accepted": "2026-11-30T17:26:37-05:00",
+      "date_filed": "20261130",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1144879/000190044526000008/0001900445-26-000008-index.htm",
+      "flags": [],
+      "notes": []
+    },
+    {
+      "ticker": "APLD",
+      "issuer": "Applied Digital Corp.",
+      "issuer_cik": "0001144879",
+      "insider": "Zhang Jason Gechen",
+      "reporting_owners": [
+        "Zhang Jason Gechen"
+      ],
+      "title": "President",
+      "csuite": true,
+      "shares": 75000.0,
+      "avg_price": 12.91,
+      "value_usd": 968250.0,
+      "transaction_dates": [
+        "2026-11-27"
+      ],
+      "accepted": "2026-11-30T17:26:37-05:00",
+      "date_filed": "20261130",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1900445/000190044526000008/0001900445-26-000008-index.htm",
+      "flags": [],
+      "notes": []
+    },
+    {
+      "ticker": "BBCI",
+      "issuer": "Bradbury Capital Inc.",
+      "issuer_cik": "0001986694",
+      "insider": "LOO SEE YUEN",
+      "reporting_owners": [
+        "LOO SEE YUEN"
+      ],
+      "title": "Chief Executive Officer",
+      "csuite": true,
+      "shares": 87295.0,
+      "avg_price": 2.4305,
+      "value_usd": 212173.05,
+      "transaction_dates": [
+        "2026-11-25",
+        "2026-11-27"
+      ],
+      "accepted": "2026-11-30T12:43:09-05:00",
+      "date_filed": "20261130",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1986694/000149315226054611/0001493152-26-054611-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "BBCI",
+      "issuer": "Bradbury Capital Inc.",
+      "issuer_cik": "0001986694",
+      "insider": "LOO SEE YUEN",
+      "reporting_owners": [
+        "LOO SEE YUEN"
+      ],
+      "title": "Chief Executive Officer",
+      "csuite": true,
+      "shares": 87295.0,
+      "avg_price": 2.4305,
+      "value_usd": 212173.05,
+      "transaction_dates": [
+        "2026-11-25",
+        "2026-11-27"
+      ],
+      "accepted": "2026-11-30T12:43:09-05:00",
+      "date_filed": "20261130",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/2159016/000149315226054611/0001493152-26-054611-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "PFLT",
+      "issuer": "PennantPark Floating Rate Capital Ltd.",
+      "issuer_cik": "0001504619",
+      "insider": "PENN ARTHUR H",
+      "reporting_owners": [
+        "PENN ARTHUR H"
+      ],
+      "title": "Chairman and CEO Investment Adviser",
+      "csuite": true,
+      "shares": 32000.0,
+      "avg_price": 6.4667,
+      "value_usd": 206935.6,
+      "transaction_dates": [
+        "2026-11-25",
+        "2026-11-27"
+      ],
+      "accepted": "2026-11-30T16:05:11-05:00",
+      "date_filed": "20261130",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1284937/000119312526482016/0001193125-26-482016-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "PFLT",
+      "issuer": "PennantPark Floating Rate Capital Ltd.",
+      "issuer_cik": "0001504619",
+      "insider": "PENN ARTHUR H",
+      "reporting_owners": [
+        "PENN ARTHUR H"
+      ],
+      "title": "Chairman and CEO Investment Adviser",
+      "csuite": true,
+      "shares": 32000.0,
+      "avg_price": 6.4667,
+      "value_usd": 206935.6,
+      "transaction_dates": [
+        "2026-11-25",
+        "2026-11-27"
+      ],
+      "accepted": "2026-11-30T16:05:11-05:00",
+      "date_filed": "20261130",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1504619/000119312526482016/0001193125-26-482016-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "PNNT",
+      "issuer": "PENNANTPARK INVESTMENT CORP",
+      "issuer_cik": "0001383414",
+      "insider": "PENN ARTHUR H",
+      "reporting_owners": [
+        "PENN ARTHUR H"
+      ],
+      "title": "Chairman CEO/Investment Adviser",
+      "csuite": true,
+      "shares": 70000.0,
+      "avg_price": 2.8983,
+      "value_usd": 202882.0,
+      "transaction_dates": [
+        "2026-11-25",
+        "2026-11-27"
+      ],
+      "accepted": "2026-11-30T16:05:06-05:00",
+      "date_filed": "20261130",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1284937/000119312526482015/0001193125-26-482015-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "PNNT",
+      "issuer": "PENNANTPARK INVESTMENT CORP",
+      "issuer_cik": "0001383414",
+      "insider": "PENN ARTHUR H",
+      "reporting_owners": [
+        "PENN ARTHUR H"
+      ],
+      "title": "Chairman CEO/Investment Adviser",
+      "csuite": true,
+      "shares": 70000.0,
+      "avg_price": 2.8983,
+      "value_usd": 202882.0,
+      "transaction_dates": [
+        "2026-11-25",
+        "2026-11-27"
+      ],
+      "accepted": "2026-11-30T16:05:06-05:00",
+      "date_filed": "20261130",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1383414/000119312526482015/0001193125-26-482015-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "OTF",
+      "issuer": "Blue Owl Technology Finance Corp.",
+      "issuer_cik": "0001747777",
+      "insider": "Lamm, Jonathan",
+      "reporting_owners": [
+        "Lamm, Jonathan"
+      ],
+      "title": "CFO and COO",
+      "csuite": true,
+      "shares": 21350.0,
+      "avg_price": 9.3349,
+      "value_usd": 199301.0,
+      "transaction_dates": [
+        "2026-11-25"
+      ],
+      "accepted": "2026-11-30T16:15:03-05:00",
+      "date_filed": "20261130",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1747777/000119312526482058/0001193125-26-482058-index.htm",
+      "flags": [],
+      "notes": []
+    },
+    {
+      "ticker": "OTF",
+      "issuer": "Blue Owl Technology Finance Corp.",
+      "issuer_cik": "0001747777",
+      "insider": "Lamm, Jonathan",
+      "reporting_owners": [
+        "Lamm, Jonathan"
+      ],
+      "title": "CFO and COO",
+      "csuite": true,
+      "shares": 21350.0,
+      "avg_price": 9.3349,
+      "value_usd": 199301.0,
+      "transaction_dates": [
+        "2026-11-25"
+      ],
+      "accepted": "2026-11-30T16:15:03-05:00",
+      "date_filed": "20261130",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1635532/000119312526482058/0001193125-26-482058-index.htm",
+      "flags": [],
+      "notes": []
+    }
+  ],
+  "flagged": [
+    {
+      "ticker": "TEAM",
+      "issuer": "Atlassian Corp",
+      "issuer_cik": "0001650372",
+      "insider": "Cannon-Brookes Michael",
+      "reporting_owners": [
+        "Cannon-Brookes Michael"
+      ],
+      "title": "CEO, Co-Founder",
+      "csuite": true,
+      "shares": 13400.0,
+      "avg_price": 149.2676,
+      "value_usd": 2000185.4,
+      "transaction_dates": [
+        "2026-11-27"
+      ],
+      "accepted": "2026-11-30T16:03:23-05:00",
+      "date_filed": "20261130",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000044/0001666120-26-000044-index.htm",
+      "flags": [
+        "10b5-1 PLAN"
+      ],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "TEAM",
+      "issuer": "Atlassian Corp",
+      "issuer_cik": "0001650372",
+      "insider": "Cannon-Brookes Michael",
+      "reporting_owners": [
+        "Cannon-Brookes Michael"
+      ],
+      "title": "CEO, Co-Founder",
+      "csuite": true,
+      "shares": 13400.0,
+      "avg_price": 149.2676,
+      "value_usd": 2000185.4,
+      "transaction_dates": [
+        "2026-11-27"
+      ],
+      "accepted": "2026-11-30T16:03:23-05:00",
+      "date_filed": "20261130",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000044/0001666120-26-000044-index.htm",
+      "flags": [
+        "10b5-1 PLAN"
+      ],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "API",
+      "issuer": "Agora, Inc.",
+      "issuer_cik": "0001802883",
+      "insider": "Zhao Bin",
+      "reporting_owners": [
+        "Zhao Bin"
+      ],
+      "title": "Chief Executive Officer",
+      "csuite": true,
+      "shares": 75873.0,
+      "avg_price": 3.4204,
+      "value_usd": 259515.7,
+      "transaction_dates": [
+        "2026-11-27",
+        "2026-11-30"
+      ],
+      "accepted": "2026-11-30T19:07:40-05:00",
+      "date_filed": "20261130",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1802883/000119312526482447/0001193125-26-482447-index.htm",
+      "flags": [
+        "10b5-1 PLAN"
+      ],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "API",
+      "issuer": "Agora, Inc.",
+      "issuer_cik": "0001802883",
+      "insider": "Zhao Bin",
+      "reporting_owners": [
+        "Zhao Bin"
+      ],
+      "title": "Chief Executive Officer",
+      "csuite": true,
+      "shares": 75873.0,
+      "avg_price": 3.4204,
+      "value_usd": 259515.7,
+      "transaction_dates": [
+        "2026-11-27",
+        "2026-11-30"
+      ],
+      "accepted": "2026-11-30T19:07:40-05:00",
+      "date_filed": "20261130",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1843236/000119312526482447/0001193125-26-482447-index.htm",
+      "flags": [
+        "10b5-1 PLAN"
+      ],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    }
+  ],
+  "batches": [
+    {
+      "ticker": "LCGMD",
+      "date_filed": "20261130",
+      "insiders": [
+        "Alford Tony L",
+        "SHARMAN MARK BRADY"
+      ],
+      "values": [
+        10440.0,
+        10440.0,
+        10416.0,
+        10416.0
+      ]
+    },
+    {
+      "ticker": "DRIO",
+      "date_filed": "20261130",
+      "insiders": [
+        "MCGRATH DENNIS M",
+        "Matheis Dennis",
+        "PALUMBO JOHN R"
+      ],
+      "values": [
+        20422.6,
+        16035.0,
+        40297.0,
+        16035.0,
+        40297.0,
+        20422.6
+      ]
+    }
+  ],
+  "errors": [],
+  "sec_requests": 1118
+}
