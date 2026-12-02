@@ -1,1 +1,2 @@
 date,n,ticker,outcome,shares,entry,stop,exit,exit_reason,pnl_usd,pnl_r,client_order_id
+2026-12-01,1,RELY,REJECTED BY ME,,,20.14,,,,,
