@@ -1,0 +1,574 @@
+{
+  "index_date": "2026-12-01",
+  "index_url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261201.idx",
+  "form4_filings": 994,
+  "purchases_any_insider": 160,
+  "candidates": [
+    {
+      "ticker": "UMAC",
+      "issuer": "Unusual Machines, Inc.",
+      "issuer_cik": "0001956955",
+      "insider": "Evans Allan Thomas",
+      "reporting_owners": [
+        "Evans Allan Thomas"
+      ],
+      "title": "Chief Executive Officer",
+      "csuite": true,
+      "shares": 100000.0,
+      "avg_price": 9.9159,
+      "value_usd": 991590.0,
+      "transaction_dates": [
+        "2026-11-30"
+      ],
+      "accepted": "2026-12-01T16:10:21-05:00",
+      "date_filed": "20261201",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1840143/000168316826009210/0001683168-26-009210-index.htm",
+      "flags": [],
+      "notes": []
+    },
+    {
+      "ticker": "UMAC",
+      "issuer": "Unusual Machines, Inc.",
+      "issuer_cik": "0001956955",
+      "insider": "Evans Allan Thomas",
+      "reporting_owners": [
+        "Evans Allan Thomas"
+      ],
+      "title": "Chief Executive Officer",
+      "csuite": true,
+      "shares": 100000.0,
+      "avg_price": 9.9159,
+      "value_usd": 991590.0,
+      "transaction_dates": [
+        "2026-11-30"
+      ],
+      "accepted": "2026-12-01T16:10:21-05:00",
+      "date_filed": "20261201",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1956955/000168316826009210/0001683168-26-009210-index.htm",
+      "flags": [],
+      "notes": []
+    },
+    {
+      "ticker": "CRML",
+      "issuer": "Critical Metals Corp.",
+      "issuer_cik": "0001951089",
+      "insider": "Sage Antony William Paul",
+      "reporting_owners": [
+        "Sage Antony William Paul"
+      ],
+      "title": "Chief Executive Officer",
+      "csuite": true,
+      "shares": 134907.0,
+      "avg_price": 2.9,
+      "value_usd": 391230.3,
+      "transaction_dates": [
+        "2026-11-30"
+      ],
+      "accepted": "2026-12-01T16:01:24-05:00",
+      "date_filed": "20261201",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1951089/000121390026125461/0001213900-26-125461-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "CRML",
+      "issuer": "Critical Metals Corp.",
+      "issuer_cik": "0001951089",
+      "insider": "Sage Antony William Paul",
+      "reporting_owners": [
+        "Sage Antony William Paul"
+      ],
+      "title": "Chief Executive Officer",
+      "csuite": true,
+      "shares": 134907.0,
+      "avg_price": 2.9,
+      "value_usd": 391230.3,
+      "transaction_dates": [
+        "2026-11-30"
+      ],
+      "accepted": "2026-12-01T16:01:24-05:00",
+      "date_filed": "20261201",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/2119453/000121390026125461/0001213900-26-125461-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "GAM",
+      "issuer": "GENERAL AMERICAN INVESTORS CO INC",
+      "issuer_cik": "0000040417",
+      "insider": "DAVIDSON SPENCER",
+      "reporting_owners": [
+        "DAVIDSON SPENCER"
+      ],
+      "title": "Chairman",
+      "csuite": true,
+      "shares": 10000.0,
+      "avg_price": 22.0,
+      "value_usd": 220000.0,
+      "transaction_dates": [
+        "2026-12-01"
+      ],
+      "accepted": "2026-12-01T17:58:06-05:00",
+      "date_filed": "20261201",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1215920/000004041726000058/0000040417-26-000058-index.htm",
+      "flags": [],
+      "notes": []
+    },
+    {
+      "ticker": "GAM",
+      "issuer": "GENERAL AMERICAN INVESTORS CO INC",
+      "issuer_cik": "0000040417",
+      "insider": "DAVIDSON SPENCER",
+      "reporting_owners": [
+        "DAVIDSON SPENCER"
+      ],
+      "title": "Chairman",
+      "csuite": true,
+      "shares": 10000.0,
+      "avg_price": 22.0,
+      "value_usd": 220000.0,
+      "transaction_dates": [
+        "2026-12-01"
+      ],
+      "accepted": "2026-12-01T17:58:06-05:00",
+      "date_filed": "20261201",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/40417/000004041726000058/0000040417-26-000058-index.htm",
+      "flags": [],
+      "notes": []
+    },
+    {
+      "ticker": "UVV",
+      "issuer": "UNIVERSAL CORP /VA/",
+      "issuer_cik": "0000102037",
+      "insider": "Wigner Preston Douglas",
+      "reporting_owners": [
+        "Wigner Preston Douglas"
+      ],
+      "title": "Chairman, President & CEO",
+      "csuite": true,
+      "shares": 6114.0,
+      "avg_price": 32.8527,
+      "value_usd": 200861.41,
+      "transaction_dates": [
+        "2026-11-27"
+      ],
+      "accepted": "2026-12-01T16:15:03-05:00",
+      "date_filed": "20261201",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/102037/000119312526483738/0001193125-26-483738-index.htm",
+      "flags": [],
+      "notes": []
+    },
+    {
+      "ticker": "UVV",
+      "issuer": "UNIVERSAL CORP /VA/",
+      "issuer_cik": "0000102037",
+      "insider": "Wigner Preston Douglas",
+      "reporting_owners": [
+        "Wigner Preston Douglas"
+      ],
+      "title": "Chairman, President & CEO",
+      "csuite": true,
+      "shares": 6114.0,
+      "avg_price": 32.8527,
+      "value_usd": 200861.41,
+      "transaction_dates": [
+        "2026-11-27"
+      ],
+      "accepted": "2026-12-01T16:15:03-05:00",
+      "date_filed": "20261201",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1339833/000119312526483738/0001193125-26-483738-index.htm",
+      "flags": [],
+      "notes": []
+    },
+    {
+      "ticker": "EPSN",
+      "issuer": "Epsilon Energy Ltd.",
+      "issuer_cik": "0001726126",
+      "insider": "Stabell Jason",
+      "reporting_owners": [
+        "Stabell Jason"
+      ],
+      "title": "Chief Executive Officer",
+      "csuite": true,
+      "shares": 33180.0,
+      "avg_price": 5.3983,
+      "value_usd": 179114.16,
+      "transaction_dates": [
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01"
+      ],
+      "accepted": "2026-12-01T19:15:07-05:00",
+      "date_filed": "20261201",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1726126/000110465926133488/0001104659-26-133488-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "EPSN",
+      "issuer": "Epsilon Energy Ltd.",
+      "issuer_cik": "0001726126",
+      "insider": "Stabell Jason",
+      "reporting_owners": [
+        "Stabell Jason"
+      ],
+      "title": "Chief Executive Officer",
+      "csuite": true,
+      "shares": 33180.0,
+      "avg_price": 5.3983,
+      "value_usd": 179114.16,
+      "transaction_dates": [
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01"
+      ],
+      "accepted": "2026-12-01T19:15:07-05:00",
+      "date_filed": "20261201",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1937240/000110465926133488/0001104659-26-133488-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "AMCI",
+      "issuer": "AMC Robotics Corp",
+      "issuer_cik": "0001937891",
+      "insider": "Da Shengwei (Sean)",
+      "reporting_owners": [
+        "Da Shengwei (Sean)"
+      ],
+      "title": "CEO",
+      "csuite": true,
+      "shares": 152223.0,
+      "avg_price": 1.0056,
+      "value_usd": 153082.49,
+      "transaction_dates": [
+        "2026-11-27",
+        "2026-11-30"
+      ],
+      "accepted": "2026-12-01T16:02:32-05:00",
+      "date_filed": "20261201",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1937891/000109489126000328/0001094891-26-000328-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "AMCI",
+      "issuer": "AMC Robotics Corp",
+      "issuer_cik": "0001937891",
+      "insider": "Da Shengwei (Sean)",
+      "reporting_owners": [
+        "Da Shengwei (Sean)"
+      ],
+      "title": "CEO",
+      "csuite": true,
+      "shares": 152223.0,
+      "avg_price": 1.0056,
+      "value_usd": 153082.49,
+      "transaction_dates": [
+        "2026-11-27",
+        "2026-11-30"
+      ],
+      "accepted": "2026-12-01T16:02:32-05:00",
+      "date_filed": "20261201",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/2089104/000109489126000328/0001094891-26-000328-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "PLUG",
+      "issuer": "PLUG POWER INC",
+      "issuer_cik": "0001093691",
+      "insider": "Crespo Jose Luis",
+      "reporting_owners": [
+        "Crespo Jose Luis"
+      ],
+      "title": "CEO & President",
+      "csuite": true,
+      "shares": 100000.0,
+      "avg_price": 1.085,
+      "value_usd": 108500.0,
+      "transaction_dates": [
+        "2026-11-30"
+      ],
+      "accepted": "2026-12-01T08:36:11-05:00",
+      "date_filed": "20261201",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1893770/000110465926133110/0001104659-26-133110-index.htm",
+      "flags": [],
+      "notes": []
+    },
+    {
+      "ticker": "PLUG",
+      "issuer": "PLUG POWER INC",
+      "issuer_cik": "0001093691",
+      "insider": "Crespo Jose Luis",
+      "reporting_owners": [
+        "Crespo Jose Luis"
+      ],
+      "title": "CEO & President",
+      "csuite": true,
+      "shares": 100000.0,
+      "avg_price": 1.085,
+      "value_usd": 108500.0,
+      "transaction_dates": [
+        "2026-11-30"
+      ],
+      "accepted": "2026-12-01T08:36:11-05:00",
+      "date_filed": "20261201",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1093691/000110465926133110/0001104659-26-133110-index.htm",
+      "flags": [],
+      "notes": []
+    }
+  ],
+  "flagged": [
+    {
+      "ticker": "TEAM",
+      "issuer": "Atlassian Corp",
+      "issuer_cik": "0001650372",
+      "insider": "Cannon-Brookes Michael",
+      "reporting_owners": [
+        "Cannon-Brookes Michael"
+      ],
+      "title": "CEO, Co-Founder",
+      "csuite": true,
+      "shares": 13400.0,
+      "avg_price": 145.7407,
+      "value_usd": 1952925.96,
+      "transaction_dates": [
+        "2026-11-30"
+      ],
+      "accepted": "2026-12-01T16:04:16-05:00",
+      "date_filed": "20261201",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000045/0001666120-26-000045-index.htm",
+      "flags": [
+        "10b5-1 PLAN"
+      ],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "TEAM",
+      "issuer": "Atlassian Corp",
+      "issuer_cik": "0001650372",
+      "insider": "Cannon-Brookes Michael",
+      "reporting_owners": [
+        "Cannon-Brookes Michael"
+      ],
+      "title": "CEO, Co-Founder",
+      "csuite": true,
+      "shares": 13400.0,
+      "avg_price": 145.7407,
+      "value_usd": 1952925.96,
+      "transaction_dates": [
+        "2026-11-30"
+      ],
+      "accepted": "2026-12-01T16:04:16-05:00",
+      "date_filed": "20261201",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000045/0001666120-26-000045-index.htm",
+      "flags": [
+        "10b5-1 PLAN"
+      ],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "BHR",
+      "issuer": "Braemar Hotels & Resorts Inc.",
+      "issuer_cik": "0001574085",
+      "insider": "Stockton Richard J",
+      "reporting_owners": [
+        "Stockton Richard J"
+      ],
+      "title": "President and CEO",
+      "csuite": true,
+      "shares": 60000.0,
+      "avg_price": 3.8133,
+      "value_usd": 228800.0,
+      "transaction_dates": [
+        "2026-11-27"
+      ],
+      "accepted": "2026-12-01T16:30:30-05:00",
+      "date_filed": "20261201",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1574085/000110465926133376/0001104659-26-133376-index.htm",
+      "flags": [
+        "BATCH: 3 insiders bought BHR on 20261201"
+      ],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "BHR",
+      "issuer": "Braemar Hotels & Resorts Inc.",
+      "issuer_cik": "0001574085",
+      "insider": "Stockton Richard J",
+      "reporting_owners": [
+        "Stockton Richard J"
+      ],
+      "title": "President and CEO",
+      "csuite": true,
+      "shares": 60000.0,
+      "avg_price": 3.8133,
+      "value_usd": 228800.0,
+      "transaction_dates": [
+        "2026-11-27"
+      ],
+      "accepted": "2026-12-01T16:30:30-05:00",
+      "date_filed": "20261201",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1688739/000110465926133376/0001104659-26-133376-index.htm",
+      "flags": [
+        "BATCH: 3 insiders bought BHR on 20261201"
+      ],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "BANC",
+      "issuer": "BANC OF CALIFORNIA, INC.",
+      "issuer_cik": "0001169770",
+      "insider": "Kauder Joseph",
+      "reporting_owners": [
+        "Kauder Joseph"
+      ],
+      "title": "CHIEF FINANCIAL OFFICER",
+      "csuite": true,
+      "shares": 4040.0,
+      "avg_price": 24.76,
+      "value_usd": 100030.4,
+      "transaction_dates": [
+        "2026-11-27"
+      ],
+      "accepted": "2026-12-01T17:40:18-05:00",
+      "date_filed": "20261201",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1169770/000198478226000008/0001984782-26-000008-index.htm",
+      "flags": [
+        "NOT OPEN MARKET? footnote mentions 'Dividend Reinvestment'"
+      ],
+      "notes": []
+    },
+    {
+      "ticker": "BANC",
+      "issuer": "BANC OF CALIFORNIA, INC.",
+      "issuer_cik": "0001169770",
+      "insider": "Kauder Joseph",
+      "reporting_owners": [
+        "Kauder Joseph"
+      ],
+      "title": "CHIEF FINANCIAL OFFICER",
+      "csuite": true,
+      "shares": 4040.0,
+      "avg_price": 24.76,
+      "value_usd": 100030.4,
+      "transaction_dates": [
+        "2026-11-27"
+      ],
+      "accepted": "2026-12-01T17:40:18-05:00",
+      "date_filed": "20261201",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1984782/000198478226000008/0001984782-26-000008-index.htm",
+      "flags": [
+        "NOT OPEN MARKET? footnote mentions 'Dividend Reinvestment'"
+      ],
+      "notes": []
+    }
+  ],
+  "batches": [
+    {
+      "ticker": "ATLO",
+      "date_filed": "20261201",
+      "insiders": [
+        "Cassabaum Michelle R",
+        "Johnson Dan E",
+        "Swartz Kevin L"
+      ],
+      "values": [
+        6466.0,
+        6289.73,
+        6630.0,
+        6289.73,
+        6630.0,
+        6466.0
+      ]
+    },
+    {
+      "ticker": "CWBC",
+      "date_filed": "20261201",
+      "insiders": [
+        "BARTLEIN ROBERT",
+        "CAGLE DAWN M",
+        "LIVINGSTON SHANNON R"
+      ],
+      "values": [
+        71700.0,
+        3463.2,
+        71700.0,
+        1948.05,
+        3463.2,
+        1948.05
+      ]
+    },
+    {
+      "ticker": "BHR",
+      "date_filed": "20261201",
+      "insiders": [
+        "Coe Justin",
+        "Haiman Robert G.",
+        "Stockton Richard J"
+      ],
+      "values": [
+        228800.0,
+        98988.7,
+        50024.64,
+        50024.64,
+        98988.7,
+        228800.0
+      ]
+    },
+    {
+      "ticker": "CWD",
+      "date_filed": "20261201",
+      "insiders": [
+        "GERBER WILLIAM J",
+        "Taylor Lawrence X. III"
+      ],
+      "values": [
+        8073.2,
+        8187.5,
+        8187.5,
+        8073.2
+      ]
+    },
+    {
+      "ticker": "SRTA",
+      "date_filed": "20261201",
+      "insiders": [
+        "Heyburn William A.",
+        "LAUCK ANDREW",
+        "Tomkiel Melissa M."
+      ],
+      "values": [
+        99995.79,
+        23850.0,
+        23850.0,
+        99995.79,
+        24701.25,
+        24701.25
+      ]
+    }
+  ],
+  "errors": [],
+  "sec_requests": 995
+}
