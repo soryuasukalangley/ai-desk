@@ -1,0 +1,5 @@
+date,ticker,outcome,would_be_entry,would_be_exit,would_be_r,status
+2026-12-01,FIVN,KILLED BY SKEPTIC,24.00,26.17,0.70,PROVISIONAL (day 4 of 5; marked at 12-04 close; stop 20.91 not touched)
+2026-12-01,APLD,KILLED BY SKEPTIC,14.48,14.49,0.00,PROVISIONAL (day 4 of 5; marked at 12-04 close; stop 11.25 not touched)
+2026-12-01,RELY,REJECTED BY ME,23.87,24.17,0.15,PROVISIONAL (day 4 of 5; stop 21.87; ticket limit 22.51 was below the 23.87 open so the real order likely would not have filled)
+2026-12-02,UMAC,KILLED BY SKEPTIC,12.05,11.57,-0.23,PROVISIONAL (day 3 of 5; marked at 12-04 close; stop 9.93 not touched)
