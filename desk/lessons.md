@@ -6,3 +6,6 @@ Every agent reads this before every task. Journal appends up to 3 lessons each F
 - 2026-W49: RELY opened 23.87 on 12-01, 6.6% above the ticket limit of 22.51 set from the prior close. Insider buys filed after the close can gap past a limit set from the last close (1 case).
 - 2026-W49: 3 Skeptic KILLs (FIVN, APLD, UMAC) had a provisional net of +0.47R forgone at day 3-4 of 5. Judge KILLs at day 5, not before (3 cases, not conclusive).
 - 2026-W49: desk/quant/ has no backtest average R, so the 20-trade decay check cannot run. Quant must log it in changes.md.
+- 2026-W50: The W49 KILLs reversed at day 5: net +0.47R provisional at day 4 became -0.42R final (FIVN +0.53, APLD -0.36, UMAC -0.59). A day-4 mark was not a reliable guide (3 cases).
+- 2026-W50: SEC returns HTTP 403 (S3 AccessDenied) for a Form 4 daily index file that is not published yet. form4.py treated it as an error and the desk screened nothing on 12-08, 12-09 and 12-10. Check data freshness before reading "no names" as a quiet market.
+- 2026-W50: ATR(14) seeding changed W49 stops by about 0.4 (2%). Fix one ATR method in desk/quant/ so tickets and the journal agree.
