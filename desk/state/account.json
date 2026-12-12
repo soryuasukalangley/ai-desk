@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-11T21:54:00-05:00",
-  "date": "2026-12-11",
-  "is_trading_day": true,
+  "as_of": "2026-12-12T06:26:34-05:00",
+  "date": "2026-12-12",
+  "is_trading_day": false,
   "is_paper": true,
   "equity": 100000.0,
   "last_equity": 100000.0,
