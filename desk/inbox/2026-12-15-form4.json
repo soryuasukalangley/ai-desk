@@ -1,0 +1,303 @@
+{
+  "index_date": "2026-12-14",
+  "index_url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261214.idx",
+  "form4_filings": 1489,
+  "purchases_any_insider": 204,
+  "candidates": [
+    {
+      "ticker": "BSM",
+      "issuer": "Black Stone Minerals, L.P.",
+      "issuer_cik": "0001621434",
+      "insider": "Carter Thomas L Jr",
+      "reporting_owners": [
+        "Carter Thomas L Jr"
+      ],
+      "title": "Executive Chairman",
+      "csuite": true,
+      "shares": 56000.0,
+      "avg_price": 13.3231,
+      "value_usd": 746092.9,
+      "transaction_dates": [
+        "2026-12-10",
+        "2026-12-11"
+      ],
+      "accepted": "2026-12-14T17:00:42-05:00",
+      "date_filed": "20261214",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1621434/000131996026000018/0001319960-26-000018-index.htm",
+      "flags": [],
+      "notes": []
+    },
+    {
+      "ticker": "BSM",
+      "issuer": "Black Stone Minerals, L.P.",
+      "issuer_cik": "0001621434",
+      "insider": "Carter Thomas L Jr",
+      "reporting_owners": [
+        "Carter Thomas L Jr"
+      ],
+      "title": "Executive Chairman",
+      "csuite": true,
+      "shares": 56000.0,
+      "avg_price": 13.3231,
+      "value_usd": 746092.9,
+      "transaction_dates": [
+        "2026-12-10",
+        "2026-12-11"
+      ],
+      "accepted": "2026-12-14T17:00:42-05:00",
+      "date_filed": "20261214",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1319960/000131996026000018/0001319960-26-000018-index.htm",
+      "flags": [],
+      "notes": []
+    },
+    {
+      "ticker": "LOGC",
+      "issuer": "ContextLogic Holdings Inc.",
+      "issuer_cik": "0002064307",
+      "insider": "Ward Mark Joseph",
+      "reporting_owners": [
+        "Ward Mark Joseph"
+      ],
+      "title": "President",
+      "csuite": true,
+      "shares": 17500.0,
+      "avg_price": 14.9567,
+      "value_usd": 261742.25,
+      "transaction_dates": [
+        "2026-12-11"
+      ],
+      "accepted": "2026-12-14T16:43:35-05:00",
+      "date_filed": "20261214",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/2064307/000119312526496068/0001193125-26-496068-index.htm",
+      "flags": [],
+      "notes": []
+    },
+    {
+      "ticker": "LOGC",
+      "issuer": "ContextLogic Holdings Inc.",
+      "issuer_cik": "0002064307",
+      "insider": "Ward Mark Joseph",
+      "reporting_owners": [
+        "Ward Mark Joseph"
+      ],
+      "title": "President",
+      "csuite": true,
+      "shares": 17500.0,
+      "avg_price": 14.9567,
+      "value_usd": 261742.25,
+      "transaction_dates": [
+        "2026-12-11"
+      ],
+      "accepted": "2026-12-14T16:43:35-05:00",
+      "date_filed": "20261214",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/2059110/000119312526496068/0001193125-26-496068-index.htm",
+      "flags": [],
+      "notes": []
+    },
+    {
+      "ticker": "LX",
+      "issuer": "LexinFintech Holdings Ltd.",
+      "issuer_cik": "0001708259",
+      "insider": "Xiao Wenjie",
+      "reporting_owners": [
+        "Xiao Wenjie"
+      ],
+      "title": "Chief Executive Officer",
+      "csuite": true,
+      "shares": 260410.0,
+      "avg_price": 0.759,
+      "value_usd": 197653.3,
+      "transaction_dates": [
+        "2026-12-10",
+        "2026-12-11"
+      ],
+      "accepted": "2026-12-14T16:30:03-05:00",
+      "date_filed": "20261214",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1708259/000119312526496033/0001193125-26-496033-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "LX",
+      "issuer": "LexinFintech Holdings Ltd.",
+      "issuer_cik": "0001708259",
+      "insider": "Xiao Wenjie",
+      "reporting_owners": [
+        "Xiao Wenjie"
+      ],
+      "title": "Chief Executive Officer",
+      "csuite": true,
+      "shares": 260410.0,
+      "avg_price": 0.759,
+      "value_usd": 197653.3,
+      "transaction_dates": [
+        "2026-12-10",
+        "2026-12-11"
+      ],
+      "accepted": "2026-12-14T16:30:03-05:00",
+      "date_filed": "20261214",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730801/000119312526496033/0001193125-26-496033-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    }
+  ],
+  "flagged": [
+    {
+      "ticker": "TEAM",
+      "issuer": "Atlassian Corp",
+      "issuer_cik": "0001650372",
+      "insider": "Cannon-Brookes Michael",
+      "reporting_owners": [
+        "Cannon-Brookes Michael"
+      ],
+      "title": "CEO, Co-Founder",
+      "csuite": true,
+      "shares": 13400.0,
+      "avg_price": 126.0145,
+      "value_usd": 1688593.71,
+      "transaction_dates": [
+        "2026-12-11"
+      ],
+      "accepted": "2026-12-14T20:31:02-05:00",
+      "date_filed": "20261214",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000054/0001666120-26-000054-index.htm",
+      "flags": [
+        "10b5-1 PLAN"
+      ],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "TEAM",
+      "issuer": "Atlassian Corp",
+      "issuer_cik": "0001650372",
+      "insider": "Cannon-Brookes Michael",
+      "reporting_owners": [
+        "Cannon-Brookes Michael"
+      ],
+      "title": "CEO, Co-Founder",
+      "csuite": true,
+      "shares": 13400.0,
+      "avg_price": 126.0145,
+      "value_usd": 1688593.71,
+      "transaction_dates": [
+        "2026-12-11"
+      ],
+      "accepted": "2026-12-14T20:31:02-05:00",
+      "date_filed": "20261214",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000054/0001666120-26-000054-index.htm",
+      "flags": [
+        "10b5-1 PLAN"
+      ],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "ECX",
+      "issuer": "ECARX Holdings Inc.",
+      "issuer_cik": "0001861974",
+      "insider": "Shen Ziyu",
+      "reporting_owners": [
+        "Shen Ziyu"
+      ],
+      "title": "Chief Executive Officer",
+      "csuite": true,
+      "shares": 1019300.0,
+      "avg_price": 0.9306,
+      "value_usd": 948560.58,
+      "transaction_dates": [
+        "2026-12-11"
+      ],
+      "accepted": "2026-12-14T06:42:14-05:00",
+      "date_filed": "20261214",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1861974/000110465926136732/0001104659-26-136732-index.htm",
+      "flags": [
+        "10b5-1 PLAN"
+      ],
+      "notes": []
+    },
+    {
+      "ticker": "ECX",
+      "issuer": "ECARX Holdings Inc.",
+      "issuer_cik": "0001861974",
+      "insider": "Shen Ziyu",
+      "reporting_owners": [
+        "Shen Ziyu"
+      ],
+      "title": "Chief Executive Officer",
+      "csuite": true,
+      "shares": 1019300.0,
+      "avg_price": 0.9306,
+      "value_usd": 948560.58,
+      "transaction_dates": [
+        "2026-12-11"
+      ],
+      "accepted": "2026-12-14T06:42:14-05:00",
+      "date_filed": "20261214",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1965904/000110465926136732/0001104659-26-136732-index.htm",
+      "flags": [
+        "10b5-1 PLAN"
+      ],
+      "notes": []
+    },
+    {
+      "ticker": "MTDR",
+      "issuer": "Matador Resources Co",
+      "issuer_cik": "0001520006",
+      "insider": "Foran Joseph Wm",
+      "reporting_owners": [
+        "Foran Joseph Wm"
+      ],
+      "title": "Chairman and CEO",
+      "csuite": true,
+      "shares": 14500.0,
+      "avg_price": 44.251,
+      "value_usd": 641640.0,
+      "transaction_dates": [
+        "2026-12-10",
+        "2026-12-11"
+      ],
+      "accepted": "2026-12-14T07:45:38-05:00",
+      "date_filed": "20261214",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1540655/000154065526000045/0001540655-26-000045-index.htm",
+      "flags": [
+        "NOT OPEN MARKET? footnote mentions 'Employee Stock Purchase'"
+      ],
+      "notes": []
+    },
+    {
+      "ticker": "MTDR",
+      "issuer": "Matador Resources Co",
+      "issuer_cik": "0001520006",
+      "insider": "Foran Joseph Wm",
+      "reporting_owners": [
+        "Foran Joseph Wm"
+      ],
+      "title": "Chairman and CEO",
+      "csuite": true,
+      "shares": 14500.0,
+      "avg_price": 44.251,
+      "value_usd": 641640.0,
+      "transaction_dates": [
+        "2026-12-10",
+        "2026-12-11"
+      ],
+      "accepted": "2026-12-14T07:45:38-05:00",
+      "date_filed": "20261214",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1520006/000154065526000045/0001540655-26-000045-index.htm",
+      "flags": [
+        "NOT OPEN MARKET? footnote mentions 'Employee Stock Purchase'"
+      ],
+      "notes": []
+    }
+  ],
+  "batches": [],
+  "errors": [],
+  "sec_requests": 1490
+}
