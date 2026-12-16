@@ -1,0 +1,725 @@
+{
+  "index_date": "2026-12-15",
+  "index_url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261215.idx",
+  "form4_filings": 1468,
+  "purchases_any_insider": 268,
+  "candidates": [
+    {
+      "ticker": "BH",
+      "issuer": "Biglari Holdings Inc.",
+      "issuer_cik": "0001726173",
+      "insider": "BIGLARI, SARDAR",
+      "reporting_owners": [
+        "BIGLARI, SARDAR",
+        "BIGLARI CAPITAL CORP.",
+        "LION FUND, L.P."
+      ],
+      "title": "Chairman and CEO",
+      "csuite": true,
+      "shares": 2000.0,
+      "avg_price": 1991.0,
+      "value_usd": 3982000.0,
+      "transaction_dates": [
+        "2026-12-15"
+      ],
+      "accepted": "2026-12-15T18:59:29-05:00",
+      "date_filed": "20261215",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1334429/000092189526003344/0000921895-26-003344-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "BH",
+      "issuer": "Biglari Holdings Inc.",
+      "issuer_cik": "0001726173",
+      "insider": "BIGLARI, SARDAR",
+      "reporting_owners": [
+        "BIGLARI, SARDAR",
+        "BIGLARI CAPITAL CORP.",
+        "LION FUND, L.P."
+      ],
+      "title": "Chairman and CEO",
+      "csuite": true,
+      "shares": 2000.0,
+      "avg_price": 1991.0,
+      "value_usd": 3982000.0,
+      "transaction_dates": [
+        "2026-12-15"
+      ],
+      "accepted": "2026-12-15T18:59:29-05:00",
+      "date_filed": "20261215",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1334430/000092189526003344/0000921895-26-003344-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "BH",
+      "issuer": "Biglari Holdings Inc.",
+      "issuer_cik": "0001726173",
+      "insider": "BIGLARI, SARDAR",
+      "reporting_owners": [
+        "BIGLARI, SARDAR",
+        "BIGLARI CAPITAL CORP.",
+        "LION FUND, L.P."
+      ],
+      "title": "Chairman and CEO",
+      "csuite": true,
+      "shares": 2000.0,
+      "avg_price": 1991.0,
+      "value_usd": 3982000.0,
+      "transaction_dates": [
+        "2026-12-15"
+      ],
+      "accepted": "2026-12-15T18:59:29-05:00",
+      "date_filed": "20261215",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1726173/000092189526003344/0000921895-26-003344-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "BH",
+      "issuer": "Biglari Holdings Inc.",
+      "issuer_cik": "0001726173",
+      "insider": "BIGLARI, SARDAR",
+      "reporting_owners": [
+        "BIGLARI, SARDAR",
+        "BIGLARI CAPITAL CORP.",
+        "LION FUND, L.P."
+      ],
+      "title": "Chairman and CEO",
+      "csuite": true,
+      "shares": 2000.0,
+      "avg_price": 1991.0,
+      "value_usd": 3982000.0,
+      "transaction_dates": [
+        "2026-12-15"
+      ],
+      "accepted": "2026-12-15T18:59:29-05:00",
+      "date_filed": "20261215",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1334426/000092189526003344/0000921895-26-003344-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "LMND",
+      "issuer": "Lemonade, Inc.",
+      "issuer_cik": "0001691421",
+      "insider": "Wininger Shai",
+      "reporting_owners": [
+        "Wininger Shai"
+      ],
+      "title": "President",
+      "csuite": true,
+      "shares": 28000.0,
+      "avg_price": 36.08,
+      "value_usd": 1010240.0,
+      "transaction_dates": [
+        "2026-12-14"
+      ],
+      "accepted": "2026-12-15T11:22:37-05:00",
+      "date_filed": "20261215",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1691421/000180336526000011/0001803365-26-000011-index.htm",
+      "flags": [],
+      "notes": []
+    },
+    {
+      "ticker": "LMND",
+      "issuer": "Lemonade, Inc.",
+      "issuer_cik": "0001691421",
+      "insider": "Wininger Shai",
+      "reporting_owners": [
+        "Wininger Shai"
+      ],
+      "title": "President",
+      "csuite": true,
+      "shares": 28000.0,
+      "avg_price": 36.08,
+      "value_usd": 1010240.0,
+      "transaction_dates": [
+        "2026-12-14"
+      ],
+      "accepted": "2026-12-15T11:22:37-05:00",
+      "date_filed": "20261215",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1803365/000180336526000011/0001803365-26-000011-index.htm",
+      "flags": [],
+      "notes": []
+    },
+    {
+      "ticker": "ONEW",
+      "issuer": "OneWater Marine Inc.",
+      "issuer_cik": "0001772921",
+      "insider": "Singleton Philip Austin Jr.",
+      "reporting_owners": [
+        "Singleton Philip Austin Jr.",
+        "Auburn OWMH, LLLP",
+        "Singleton Asset Management, LLC",
+        "Singleton Michelle",
+        "Philip Singleton Irrevocable Trust, dated December 24, 2015",
+        "Austin Singleton Irrevocable Trust, dated December 30, 2015"
+      ],
+      "title": "Executive Chairman See Remarks",
+      "csuite": true,
+      "shares": 24595.0,
+      "avg_price": 8.4,
+      "value_usd": 206598.0,
+      "transaction_dates": [
+        "2026-12-11"
+      ],
+      "accepted": "2026-12-15T20:29:58-05:00",
+      "date_filed": "20261215",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1887311/000177292126000088/0001772921-26-000088-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "ONEW",
+      "issuer": "OneWater Marine Inc.",
+      "issuer_cik": "0001772921",
+      "insider": "Singleton Philip Austin Jr.",
+      "reporting_owners": [
+        "Singleton Philip Austin Jr.",
+        "Auburn OWMH, LLLP",
+        "Singleton Asset Management, LLC",
+        "Singleton Michelle",
+        "Philip Singleton Irrevocable Trust, dated December 24, 2015",
+        "Austin Singleton Irrevocable Trust, dated December 30, 2015"
+      ],
+      "title": "Executive Chairman See Remarks",
+      "csuite": true,
+      "shares": 24595.0,
+      "avg_price": 8.4,
+      "value_usd": 206598.0,
+      "transaction_dates": [
+        "2026-12-11"
+      ],
+      "accepted": "2026-12-15T20:29:58-05:00",
+      "date_filed": "20261215",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1887309/000177292126000088/0001772921-26-000088-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "ONEW",
+      "issuer": "OneWater Marine Inc.",
+      "issuer_cik": "0001772921",
+      "insider": "Singleton Philip Austin Jr.",
+      "reporting_owners": [
+        "Singleton Philip Austin Jr.",
+        "Auburn OWMH, LLLP",
+        "Singleton Asset Management, LLC",
+        "Singleton Michelle",
+        "Philip Singleton Irrevocable Trust, dated December 24, 2015",
+        "Austin Singleton Irrevocable Trust, dated December 30, 2015"
+      ],
+      "title": "Executive Chairman See Remarks",
+      "csuite": true,
+      "shares": 24595.0,
+      "avg_price": 8.4,
+      "value_usd": 206598.0,
+      "transaction_dates": [
+        "2026-12-11"
+      ],
+      "accepted": "2026-12-15T20:29:58-05:00",
+      "date_filed": "20261215",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1772921/000177292126000088/0001772921-26-000088-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "ONEW",
+      "issuer": "OneWater Marine Inc.",
+      "issuer_cik": "0001772921",
+      "insider": "Singleton Philip Austin Jr.",
+      "reporting_owners": [
+        "Singleton Philip Austin Jr.",
+        "Auburn OWMH, LLLP",
+        "Singleton Asset Management, LLC",
+        "Singleton Michelle",
+        "Philip Singleton Irrevocable Trust, dated December 24, 2015",
+        "Austin Singleton Irrevocable Trust, dated December 30, 2015"
+      ],
+      "title": "Executive Chairman See Remarks",
+      "csuite": true,
+      "shares": 24595.0,
+      "avg_price": 8.4,
+      "value_usd": 206598.0,
+      "transaction_dates": [
+        "2026-12-11"
+      ],
+      "accepted": "2026-12-15T20:29:58-05:00",
+      "date_filed": "20261215",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1887308/000177292126000088/0001772921-26-000088-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "ONEW",
+      "issuer": "OneWater Marine Inc.",
+      "issuer_cik": "0001772921",
+      "insider": "Singleton Philip Austin Jr.",
+      "reporting_owners": [
+        "Singleton Philip Austin Jr.",
+        "Auburn OWMH, LLLP",
+        "Singleton Asset Management, LLC",
+        "Singleton Michelle",
+        "Philip Singleton Irrevocable Trust, dated December 24, 2015",
+        "Austin Singleton Irrevocable Trust, dated December 30, 2015"
+      ],
+      "title": "Executive Chairman See Remarks",
+      "csuite": true,
+      "shares": 24595.0,
+      "avg_price": 8.4,
+      "value_usd": 206598.0,
+      "transaction_dates": [
+        "2026-12-11"
+      ],
+      "accepted": "2026-12-15T20:29:58-05:00",
+      "date_filed": "20261215",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1886667/000177292126000088/0001772921-26-000088-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "ONEW",
+      "issuer": "OneWater Marine Inc.",
+      "issuer_cik": "0001772921",
+      "insider": "Singleton Philip Austin Jr.",
+      "reporting_owners": [
+        "Singleton Philip Austin Jr.",
+        "Auburn OWMH, LLLP",
+        "Singleton Asset Management, LLC",
+        "Singleton Michelle",
+        "Philip Singleton Irrevocable Trust, dated December 24, 2015",
+        "Austin Singleton Irrevocable Trust, dated December 30, 2015"
+      ],
+      "title": "Executive Chairman See Remarks",
+      "csuite": true,
+      "shares": 24595.0,
+      "avg_price": 8.4,
+      "value_usd": 206598.0,
+      "transaction_dates": [
+        "2026-12-11"
+      ],
+      "accepted": "2026-12-15T20:29:58-05:00",
+      "date_filed": "20261215",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1887310/000177292126000088/0001772921-26-000088-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "ONEW",
+      "issuer": "OneWater Marine Inc.",
+      "issuer_cik": "0001772921",
+      "insider": "Singleton Philip Austin Jr.",
+      "reporting_owners": [
+        "Singleton Philip Austin Jr.",
+        "Auburn OWMH, LLLP",
+        "Singleton Asset Management, LLC",
+        "Singleton Michelle",
+        "Philip Singleton Irrevocable Trust, dated December 24, 2015",
+        "Austin Singleton Irrevocable Trust, dated December 30, 2015"
+      ],
+      "title": "Executive Chairman See Remarks",
+      "csuite": true,
+      "shares": 24595.0,
+      "avg_price": 8.4,
+      "value_usd": 206598.0,
+      "transaction_dates": [
+        "2026-12-11"
+      ],
+      "accepted": "2026-12-15T20:29:58-05:00",
+      "date_filed": "20261215",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1789635/000177292126000088/0001772921-26-000088-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "YSG",
+      "issuer": "Yatsen Holding Ltd",
+      "issuer_cik": "0001819580",
+      "insider": "Yang Donghao",
+      "reporting_owners": [
+        "Yang Donghao"
+      ],
+      "title": "Chief Financial Officer",
+      "csuite": true,
+      "shares": 1322300.0,
+      "avg_price": 0.1269,
+      "value_usd": 167763.48,
+      "transaction_dates": [
+        "2026-12-11",
+        "2026-12-14"
+      ],
+      "accepted": "2026-12-15T06:02:55-05:00",
+      "date_filed": "20261215",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1501343/000119312526496653/0001193125-26-496653-index.htm",
+      "flags": [],
+      "notes": []
+    },
+    {
+      "ticker": "YSG",
+      "issuer": "Yatsen Holding Ltd",
+      "issuer_cik": "0001819580",
+      "insider": "Yang Donghao",
+      "reporting_owners": [
+        "Yang Donghao"
+      ],
+      "title": "Chief Financial Officer",
+      "csuite": true,
+      "shares": 1322300.0,
+      "avg_price": 0.1269,
+      "value_usd": 167763.48,
+      "transaction_dates": [
+        "2026-12-11",
+        "2026-12-14"
+      ],
+      "accepted": "2026-12-15T06:02:55-05:00",
+      "date_filed": "20261215",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1819580/000119312526496653/0001193125-26-496653-index.htm",
+      "flags": [],
+      "notes": []
+    },
+    {
+      "ticker": "BBCI",
+      "issuer": "Bradbury Capital Inc.",
+      "issuer_cik": "0001986694",
+      "insider": "LOO SEE YUEN",
+      "reporting_owners": [
+        "LOO SEE YUEN"
+      ],
+      "title": "Chief Executive Officer",
+      "csuite": true,
+      "shares": 33545.0,
+      "avg_price": 4.5938,
+      "value_usd": 154099.85,
+      "transaction_dates": [
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-11",
+        "2026-12-14"
+      ],
+      "accepted": "2026-12-15T12:26:34-05:00",
+      "date_filed": "20261215",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1986694/000149315226056804/0001493152-26-056804-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "BBCI",
+      "issuer": "Bradbury Capital Inc.",
+      "issuer_cik": "0001986694",
+      "insider": "LOO SEE YUEN",
+      "reporting_owners": [
+        "LOO SEE YUEN"
+      ],
+      "title": "Chief Executive Officer",
+      "csuite": true,
+      "shares": 33545.0,
+      "avg_price": 4.5938,
+      "value_usd": 154099.85,
+      "transaction_dates": [
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-11",
+        "2026-12-14"
+      ],
+      "accepted": "2026-12-15T12:26:34-05:00",
+      "date_filed": "20261215",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/2159016/000149315226056804/0001493152-26-056804-index.htm",
+      "flags": [],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "AOMC",
+      "issuer": "ODYSSEY MARINE EXPLORATION INC",
+      "issuer_cik": "0000798528",
+      "insider": "Justh Mark B",
+      "reporting_owners": [
+        "Justh Mark B"
+      ],
+      "title": "CEO",
+      "csuite": true,
+      "shares": 17000.0,
+      "avg_price": 7.3396,
+      "value_usd": 124773.2,
+      "transaction_dates": [
+        "2026-12-15"
+      ],
+      "accepted": "2026-12-15T15:55:47-05:00",
+      "date_filed": "20261215",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1582409/000119312526497439/0001193125-26-497439-index.htm",
+      "flags": [],
+      "notes": []
+    },
+    {
+      "ticker": "AOMC",
+      "issuer": "ODYSSEY MARINE EXPLORATION INC",
+      "issuer_cik": "0000798528",
+      "insider": "Justh Mark B",
+      "reporting_owners": [
+        "Justh Mark B"
+      ],
+      "title": "CEO",
+      "csuite": true,
+      "shares": 17000.0,
+      "avg_price": 7.3396,
+      "value_usd": 124773.2,
+      "transaction_dates": [
+        "2026-12-15"
+      ],
+      "accepted": "2026-12-15T15:55:47-05:00",
+      "date_filed": "20261215",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/798528/000119312526497439/0001193125-26-497439-index.htm",
+      "flags": [],
+      "notes": []
+    }
+  ],
+  "flagged": [
+    {
+      "ticker": "TEAM",
+      "issuer": "Atlassian Corp",
+      "issuer_cik": "0001650372",
+      "insider": "Cannon-Brookes Michael",
+      "reporting_owners": [
+        "Cannon-Brookes Michael"
+      ],
+      "title": "CEO, Co-Founder",
+      "csuite": true,
+      "shares": 13400.0,
+      "avg_price": 125.9286,
+      "value_usd": 1687443.37,
+      "transaction_dates": [
+        "2026-12-14"
+      ],
+      "accepted": "2026-12-15T16:09:31-05:00",
+      "date_filed": "20261215",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000055/0001666120-26-000055-index.htm",
+      "flags": [
+        "10b5-1 PLAN"
+      ],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    },
+    {
+      "ticker": "TEAM",
+      "issuer": "Atlassian Corp",
+      "issuer_cik": "0001650372",
+      "insider": "Cannon-Brookes Michael",
+      "reporting_owners": [
+        "Cannon-Brookes Michael"
+      ],
+      "title": "CEO, Co-Founder",
+      "csuite": true,
+      "shares": 13400.0,
+      "avg_price": 125.9286,
+      "value_usd": 1687443.37,
+      "transaction_dates": [
+        "2026-12-14"
+      ],
+      "accepted": "2026-12-15T16:09:31-05:00",
+      "date_filed": "20261215",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000055/0001666120-26-000055-index.htm",
+      "flags": [
+        "10b5-1 PLAN"
+      ],
+      "notes": [
+        "indirect ownership (trust/LLC/family): read the footnotes"
+      ]
+    }
+  ],
+  "batches": [
+    {
+      "ticker": "MTDR",
+      "date_filed": "20261215",
+      "insiders": [
+        "Appel Shelley F",
+        "Colodney Benjamin T",
+        "Stetson Glenn W"
+      ],
+      "values": [
+        43903.1,
+        19301.5,
+        43903.1,
+        32415.0,
+        19301.5,
+        32415.0
+      ]
+    },
+    {
+      "ticker": "OPAL",
+      "date_filed": "20261215",
+      "insiders": [
+        "Birck Darrell",
+        "Comora Mark S",
+        "Unger David C"
+      ],
+      "values": [
+        4450.0,
+        22750.0,
+        94000.0,
+        4450.0,
+        22750.0,
+        94000.0
+      ]
+    },
+    {
+      "ticker": "COFS",
+      "date_filed": "20261215",
+      "insiders": [
+        "Burke Michael J. Jr.",
+        "Burrough Eric E",
+        "McConnell Gregory A"
+      ],
+      "values": [
+        4815.0,
+        160653.7,
+        4815.0,
+        32200.0,
+        160653.7,
+        32200.0
+      ]
+    },
+    {
+      "ticker": "FLNT",
+      "date_filed": "20261215",
+      "insiders": [
+        "Conlin Matthew",
+        "GEYGAN JAMES",
+        "GLOBAL VALUE INVESTMENT CORP."
+      ],
+      "values": [
+        10485.62,
+        39642.75,
+        39642.75,
+        10485.62,
+        39642.75,
+        39642.75,
+        39642.75,
+        39642.75,
+        39642.75,
+        39642.75,
+        39642.75
+      ]
+    },
+    {
+      "ticker": "MBBC",
+      "date_filed": "20261215",
+      "insiders": [
+        "Cornish Terry",
+        "Knopf Michelle",
+        "Zillges Nicholas W"
+      ],
+      "values": [
+        9972.48,
+        9972.48,
+        9972.48,
+        9972.48,
+        35254.4,
+        35254.4
+      ]
+    },
+    {
+      "ticker": "CAPL",
+      "date_filed": "20261215",
+      "insiders": [
+        "Kelso Thomas E",
+        "Kim Mickey",
+        "Topper Joseph V. Jr.",
+        "Valosky Kenneth G"
+      ],
+      "values": [
+        190072.96,
+        95250.0,
+        97400.15,
+        4992.96,
+        4992.96,
+        95250.0,
+        190072.96,
+        97400.15
+      ]
+    },
+    {
+      "ticker": "LFMD",
+      "date_filed": "20261215",
+      "insiders": [
+        "DiTrolio Joseph",
+        "MACRAE CALUM ARCHIBALD",
+        "Simon Roberto"
+      ],
+      "values": [
+        35000.0,
+        35000.0,
+        14600.0,
+        37000.0,
+        14600.0,
+        37000.0
+      ]
+    },
+    {
+      "ticker": "EMYB",
+      "date_filed": "20261215",
+      "insiders": [
+        "Lesavoy Bernard M",
+        "Lobach David M Jr",
+        "Skumin Jeffrey C.",
+        "Stefanov Brandi",
+        "Yurconic John T"
+      ],
+      "values": [
+        10130.0,
+        33226.4,
+        10130.0,
+        5065.0,
+        1013.0,
+        10130.0,
+        33226.4,
+        5065.0,
+        1013.0,
+        10130.0
+      ]
+    },
+    {
+      "ticker": "HBCP",
+      "date_filed": "20261215",
+      "insiders": [
+        "GUIDRY DARREN E.",
+        "RADER CHRIS P"
+      ],
+      "values": [
+        27012.9,
+        27030.0,
+        27012.9,
+        27030.0
+      ]
+    }
+  ],
+  "errors": [],
+  "sec_requests": 1469
+}
