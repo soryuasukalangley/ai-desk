@@ -3,4 +3,4 @@ date,ticker,outcome,would_be_entry,would_be_exit,would_be_r,status
 2026-12-01,APLD,KILLED BY SKEPTIC,14.48,13.18,-0.36,FINAL (day 5; close 12-07; stop 10.83 not touched; low 13.15)
 2026-12-01,RELY,REJECTED BY ME,23.87,24.63,0.33,FINAL (day 5; close 12-07; stop 21.54; ticket limit 22.51 was never reached (5-day low 22.55) so the real order would not have filled)
 2026-12-02,UMAC,KILLED BY SKEPTIC,12.05,10.57,-0.59,FINAL (day 5; close 12-08; stop 9.55 not touched; low 10.01)
-2026-12-16,LMND,KILLED BY SKEPTIC,40.94,43.38,0.52,PROVISIONAL (day 2 of 5; mark = 12-18 close; day 5 closes 12-23; stop 36.27 not touched; low 40.42)
+2026-12-16,LMND,KILLED BY SKEPTIC,40.94,43.33,0.50,FINAL (day 5; close 12-23; stop 36.10 not touched; low 40.42; ticket-rule limit 40.35 was below the 12-17 low so a real order would not have filled)

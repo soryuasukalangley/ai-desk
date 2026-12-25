@@ -11,3 +11,6 @@ Every agent reads this before every task. Journal appends up to 3 lessons each F
 - 2026-W50: ATR(14) seeding changed W49 stops by about 0.4 (2%). Fix one ATR method in desk/quant/ so tickets and the journal agree.
 - 2026-W51: LMND (KILLED 12-16 as EXPENSIVE) was +0.52R provisional at day 2 (open 40.94, 12-18 close 43.38). A day-2 mark is no verdict; final on 12-23 (1 case).
 - 2026-W51: 7 of 12 briefs from 12-03 to 12-18 said NO SNAPSHOT (12-03, 04, 07, 11, 14, 17, 18), so the desk screened only on 12-15 and 12-16 in that stretch. Missing snapshots, not the strategy, explain the zero trades.
+- 2026-W52: The 1.005 x prior-close limit was below the entry-day low for all 5 names not taken (FIVN, APLD, RELY, UMAC, LMND), so none would have filled. R measured from the open shows the price move, not money the desk could have made (5 cases, yfinance daily bars).
+- 2026-W52: All 4 trading days 12-21 to 12-24 were NO SNAPSHOT. The daytime snapshot was stamped 11:52 to 14:29 ET, after the morning run (about 05:38 ET). No screen has run since 12-16.
+- 2026-W52: Of 18 trading days 12-01 to 12-24, 4 were screened, 3 failed on the Form 4 scan and 11 had NO SNAPSHOT. The screens on 12-15 and 12-16 gave 0 tickets on merit, so snapshots are not the only reason for zero trades (replaces the W51 cause).
